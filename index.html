@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMentor AI (3) - Premium Coding Education Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.2.4/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Add Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-brain"></i></div>
+                <h1>Code<span>Mentor</span></h1>
+                <div class="premium-badge">PREMIUM</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active" data-section="dashboard"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="#" data-section="learn"><i class="fas fa-book"></i> Learn</a></li>
+                    <li><a href="#" data-section="challenges"><i class="fas fa-code"></i> Challenges</a></li>
+                    <li><a href="#" data-section="explain"><i class="fas fa-file-code"></i> Explain Code</a></li>
+                    <li><a href="#" data-section="debug"><i class="fas fa-bug"></i> Debug</a></li>
+                    <li><a href="#" data-section="projects"><i class="fas fa-folder"></i> Projects</a></li>
+                    <li><a href="#" data-section="progress"><i class="fas fa-chart-line"></i> Progress</a></li>
+                    <li><a href="#" data-section="pricing"><i class="fas fa-tag"></i> Pricing</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>© 2025 CodeMentor AI</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <div class="top-bar">
+                <div class="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for lessons, challenges...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="user-profile">
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="profile-info">
+                        <span>John Doe</span>
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Profile">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="active-section">
+                <div class="dashboard-header">
+                    <h2>Welcome to CodeMentor AI</h2>
+                    <div class="quick-actions">
+                        <button class="quick-action-btn"><i class="fas fa-plus"></i> New Project</button>
+                        <button class="quick-action-btn"><i class="fas fa-download"></i> Download Resources</button>
+                    </div>
+                </div>
+                
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-book"></i>
+                        <div class="stat-details">
+                            <h3>Topics Studied</h3>
+                            <p class="stat-number">3</p>
+                            <div class="stat-progress">
+                                <span class="progress-text">+2 this week</span>
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-code"></i>
+                        <div class="stat-details">
+                            <h3>Challenges Completed</h3>
+                            <p class="stat-number">7</p>
+                            <div class="stat-progress">
+                                <span class="progress-text">+3 this week</span>
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-star"></i>
+                        <div class="stat-details">
+                            <h3>Points Earned</h3>
+                            <p class="stat-number">350</p>
+                            <div class="stat-progress">
+                                <span class="progress-text">+120 this week</span>
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="stat-details">
+                            <h3>Hours Learning</h3>
+                            <p class="stat-number">12</p>
+                            <div class="stat-progress">
+                                <span class="progress-text">+4 this week</span>
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-content">
+                    <div class="recent-activity">
+                        <div class="section-header">
+                            <h3>Recent Activity</h3>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <ul class="activity-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <p class="activity-title">Completed JavaScript Basics</p>
+                                    <p class="activity-time">2 hours ago</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <p class="activity-title">Solved FizzBuzz Challenge</p>
+                                    <p class="activity-time">Yesterday</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-question-circle"></i>
+                                <div>
+                                    <p class="activity-title">Asked question about Arrays</p>
+                                    <p class="activity-time">2 days ago</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="recommended-section">
+                        <div class="section-header">
+                            <h3>Recommended For You</h3>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="recommended-items">
+                            <div class="recommended-item">
+                                <div class="rec-icon"><i class="fas fa-video"></i></div>
+                                <div class="rec-content">
+                                    <h4>JavaScript Functions Deep Dive</h4>
+                                    <p>Take your function skills to the next level</p>
+                                </div>
+                            </div>
+                            <div class="recommended-item">
+                                <div class="rec-icon"><i class="fas fa-puzzle-piece"></i></div>
+                                <div class="rec-content">
+                                    <h4>Array Manipulation Challenge</h4>
+                                    <p>Test your array manipulation skills</p>
+                                </div>
+                            </div>
+                            <div class="recommended-item">
+                                <div class="rec-icon"><i class="fas fa-project-diagram"></i></div>
+                                <div class="rec-content">
+                                    <h4>Build a Weather App</h4>
+                                    <p>Apply your API knowledge with a real project</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="learning-path-section">
+                    <div class="section-header">
+                        <h3>Your Learning Path</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="learning-path">
+                        <div class="path-milestone completed">
+                            <div class="milestone-icon"><i class="fas fa-check"></i></div>
+                            <div class="milestone-content">
+                                <h4>HTML & CSS Fundamentals</h4>
+                                <p>Completed on Jun 10, 2025</p>
+                            </div>
+                        </div>
+                        <div class="path-connector"></div>
+                        <div class="path-milestone active">
+                            <div class="milestone-icon"><i class="fas fa-code"></i></div>
+                            <div class="milestone-content">
+                                <h4>JavaScript Basics</h4>
+                                <p>In progress - 60% completed</p>
+                                <div class="milestone-progress">
+                                    <div class="milestone-progress-bar" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="path-connector"></div>
+                        <div class="path-milestone">
+                            <div class="milestone-icon"><i class="fas fa-server"></i></div>
+                            <div class="milestone-content">
+                                <h4>Backend Development</h4>
+                                <p>Unlocks after JavaScript Basics</p>
+                            </div>
+                        </div>
+                        <div class="path-connector"></div>
+                        <div class="path-milestone">
+                            <div class="milestone-icon"><i class="fas fa-globe"></i></div>
+                            <div class="milestone-content">
+                                <h4>Full Stack Project</h4>
+                                <p>Final milestone</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learn Section -->
+            <section id="learn">
+                <div class="main-content" id="learn">
+                    <div class="top-bar-2">
+                        <div class="section-title">
+                            <h1>Learning Topics</h1>
+                            <p class="section-description">Explore our curated programming topics and enhance your skills</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Learning Topics Content -->
+                    <div class="learning-topics-container">
+                        <div class="filter-controls">
+                            <div class="search-bar">
+                                <input type="text" placeholder="Search topics...">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="filters">
+                                <select>
+                                    <option value="all">All Categories</option>
+                                    <option value="web">Web Development</option>
+                                    <option value="mobile">Mobile Development</option>
+                                    <option value="data">Data Science</option>
+                                    <option value="devops">DevOps</option>
+                                </select>
+                                <select>
+                                    <option value="all">All Levels</option>
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Learning Topics Pages -->
+                        <div class="learning-topics-page active" id="learning-page-1">
+                            <div class="learning-topics">
+                                <div class="topic" data-topic="javascript-basics">
+                                    <div class="topic-icon"><i class="fab fa-js"></i></div>
+                                    <div class="topic-content">
+                                        <h3>JavaScript Basics</h3>
+                                        <p>Learn fundamental concepts of JavaScript programming</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="html-css">
+                                    <div class="topic-icon"><i class="fas fa-code"></i></div>
+                                    <div class="topic-content">
+                                        <h3>HTML & CSS</h3>
+                                        <p>Master the building blocks of web development</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="python">
+                                    <div class="topic-icon"><i class="fab fa-python"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Python</h3>
+                                        <p>Learn Python programming from basics to advanced</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="java">
+                                    <div class="topic-icon"><i class="fab fa-java"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Java</h3>
+                                        <p>Master object-oriented programming with Java</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="cpp">
+                                    <div class="topic-icon"><i class="fas fa-cogs"></i></div>
+                                    <div class="topic-content">
+                                        <h3>C++</h3>
+                                        <p>Learn high-performance programming with C++</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="csharp">
+                                    <div class="topic-icon"><i class="fas fa-hashtag"></i></div>
+                                    <div class="topic-content">
+                                        <h3>C#</h3>
+                                        <p>Develop applications with C# and .NET framework</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="learning-topics-page" id="learning-page-2">
+                            <div class="learning-topics">
+                                <div class="topic" data-topic="golang">
+                                    <div class="topic-icon"><i class="fab fa-golang"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Go</h3>
+                                        <p>Build efficient and reliable software with Go</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="ruby">
+                                    <div class="topic-icon"><i class="fas fa-gem"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Ruby</h3>
+                                        <p>Learn elegant and productive programming with Ruby</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="php">
+                                    <div class="topic-icon"><i class="fab fa-php"></i></div>
+                                    <div class="topic-content">
+                                        <h3>PHP</h3>
+                                        <p>Create dynamic web applications with PHP</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="swift">
+                                    <div class="topic-icon"><i class="fab fa-swift"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Swift</h3>
+                                        <p>Develop iOS and macOS applications with Swift</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="kotlin">
+                                    <div class="topic-icon"><i class="fab fa-android"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Kotlin</h3>
+                                        <p>Build Android apps with Kotlin</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="rust">
+                                    <div class="topic-icon"><i class="fas fa-lock"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Rust</h3>
+                                        <p>Create safe and high-performance software with Rust</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="learning-topics-page" id="learning-page-3">
+                            <div class="learning-topics">
+                                <div class="topic" data-topic="algorithms">
+                                    <div class="topic-icon"><i class="fas fa-sitemap"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Algorithms</h3>
+                                        <p>Learn essential algorithms and data structures</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="apis">
+                                    <div class="topic-icon"><i class="fas fa-plug"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Working with APIs</h3>
+                                        <p>Learn how to interact with web APIs</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="react-basics">
+                                    <div class="topic-icon"><i class="fab fa-react"></i></div>
+                                    <div class="topic-content">
+                                        <h3>React Basics</h3>
+                                        <p>Get started with the React library</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="node-express">
+                                    <div class="topic-icon"><i class="fab fa-node-js"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Node.js & Express</h3>
+                                        <p>Build server-side applications with Node.js</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="database">
+                                    <div class="topic-icon"><i class="fas fa-database"></i></div>
+                                    <div class="topic-content">
+                                        <h3>Database Fundamentals</h3>
+                                        <p>Learn SQL and NoSQL database concepts</p>
+                                    </div>
+                                </div>
+                                <div class="topic" data-topic="ai-ml">
+                                    <div class="topic-icon"><i class="fas fa-brain"></i></div>
+                                    <div class="topic-content">
+                                        <h3>AI & Machine Learning</h3>
+                                        <p>Introduction to artificial intelligence and machine learning</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="pagination-btn active" data-page="learning-page-1">1</button>
+                        <button class="pagination-btn" data-page="learning-page-2">2</button>
+                        <button class="pagination-btn" data-page="learning-page-3">3</button>
+                    </div>
+
+                    <!-- Menambahkan kontainer respons AI khusus untuk Learn -->
+                    <div class="ai-response-container" id="learn-ai-response">
+                        <div class="response-header">
+                            <h3>AI Assistant Response</h3>
+                            <div class="response-actions">
+                                <button class="download-code-btn" data-section="learn"><i class="fas fa-download"></i> Download</button>
+                                <button><i class="fas fa-copy"></i> Copy</button>
+                                <button><i class="fas fa-redo"></i> Regenerate</button>
+                            </div>
+                        </div>
+                        <div class="response-content">
+                            <div class="welcome-message">
+                                <h2>Hello, I'm your CodeMentor AI 👋</h2>
+                                <p>I can help you learn programming concepts, solve challenges, explain code, debug issues, and work on projects together.</p>
+                                <p>Choose a topic or ask me anything about programming!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Challenges Section -->
+            <section id="challenges">
+                <div class="main-content" id="challenges">
+                    <div class="top-bar-2">
+                        <div class="section-title">
+                            <h1>Coding Challenges</h1>
+                            <p class="section-description">Test your skills with various coding challenges of different difficulty levels</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Challenges Content -->
+                    <div class="challenge-filter">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="beginner">Beginner</button>
+                        <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+                        <button class="filter-btn" data-filter="advanced">Advanced</button>
+                    </div>
+                    <div class="challenge-list page-1 active-page">
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-code"></i></div>
+                            <div class="challenge-content">
+                                <h3>FizzBuzz</h3>
+                                <p>Implement the classic FizzBuzz problem</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-sync-alt"></i></div>
+                            <div class="challenge-content">
+                                <h3>Palindrome Checker</h3>
+                                <p>Write a function to check if a string is a palindrome</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-list"></i></div>
+                            <div class="challenge-content">
+                                <h3>Array Manipulation</h3>
+                                <p>Implement various array manipulation functions</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-tasks"></i></div>
+                            <div class="challenge-content">
+                                <h3>Build a Todo App</h3>
+                                <p>Create a simple Todo application from scratch</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-calculator"></i></div>
+                            <div class="challenge-content">
+                                <h3>Calculator App</h3>
+                                <p>Build a functional calculator with JavaScript</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-chart-bar"></i></div>
+                            <div class="challenge-content">
+                                <h3>Data Visualization</h3>
+                                <p>Create a simple data visualization with D3.js</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-list page-2">
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-sort-numeric-up"></i></div>
+                            <div class="challenge-content">
+                                <h3>Fibonacci Sequence</h3>
+                                <p>Generate the Fibonacci sequence up to n numbers</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-search"></i></div>
+                            <div class="challenge-content">
+                                <h3>Binary Search</h3>
+                                <p>Implement a binary search algorithm to find an element in a sorted array</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-project-diagram"></i></div>
+                            <div class="challenge-content">
+                                <h3>Graph Traversal</h3>
+                                <p>Implement BFS and DFS algorithms for graph traversal</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-text-width"></i></div>
+                            <div class="challenge-content">
+                                <h3>String Reversal</h3>
+                                <p>Write a function to reverse a string without using built-in methods</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-random"></i></div>
+                            <div class="challenge-content">
+                                <h3>Anagram Detector</h3>
+                                <p>Check if two strings are anagrams of each other</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-cloud"></i></div>
+                            <div class="challenge-content">
+                                <h3>Weather Dashboard</h3>
+                                <p>Build a weather dashboard using a weather API</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-list page-3">
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-exchange-alt"></i></div>
+                            <div class="challenge-content">
+                                <h3>Temperature Converter</h3>
+                                <p>Create a tool to convert between Celsius and Fahrenheit</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-clock"></i></div>
+                            <div class="challenge-content">
+                                <h3>Countdown Timer</h3>
+                                <p>Build a countdown timer with start, pause, and reset functionality</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-shopping-cart"></i></div>
+                            <div class="challenge-content">
+                                <h3>Shopping Cart</h3>
+                                <p>Create a shopping cart with item management and total calculation</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="beginner">
+                            <div class="challenge-icon"><i class="fas fa-table"></i></div>
+                            <div class="challenge-content">
+                                <h3>CSV Parser</h3>
+                                <p>Write a function to parse CSV data into a structured format</p>
+                                <span class="difficulty beginner">Beginner</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="intermediate">
+                            <div class="challenge-icon"><i class="fas fa-puzzle-piece"></i></div>
+                            <div class="challenge-content">
+                                <h3>Memory Game</h3>
+                                <p>Build a card-matching memory game with JavaScript</p>
+                                <span class="difficulty intermediate">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="challenge" data-difficulty="advanced">
+                            <div class="challenge-icon"><i class="fas fa-comments"></i></div>
+                            <div class="challenge-content">
+                                <h3>Real-time Chat App</h3>
+                                <p>Create a real-time chat application using WebSockets</p>
+                                <span class="difficulty advanced">Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pagination">
+                        <button class="page-btn active" data-page="1">1</button>
+                        <button class="page-btn" data-page="2">2</button>
+                        <button class="page-btn" data-page="3">3</button>
+                    </div>
+                    
+                    <div class="custom-challenge">
+                        <h3>Custom Challenge</h3>
+                        <textarea id="custom-challenge-prompt" placeholder="Describe a custom coding challenge you want to try..."></textarea>
+                        <button id="generate-challenge">Generate Challenge</button>
+                    </div>
+
+                    <!-- Menambahkan kontainer respons AI khusus untuk Challenges -->
+                    <div class="ai-response-container" id="challenges-ai-response">
+                        <div class="response-header">
+                            <h3>AI Assistant Response</h3>
+                            <div class="response-actions">
+                                <button class="download-code-btn" data-section="challenges"><i class="fas fa-download"></i> Download</button>
+                                <button><i class="fas fa-copy"></i> Copy</button>
+                                <button><i class="fas fa-redo"></i> Regenerate</button>
+                            </div>
+                        </div>
+                        <div class="response-content">
+                            <div class="welcome-message">
+                                <h2>Ready for a coding challenge? 💪</h2>
+                                <p>Select a challenge from the list or ask me to generate a custom challenge for you.</p>
+                                <p>I'll provide hints, test cases, and evaluate your solution!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Explain Code Section -->
+            <section id="explain">
+                <div class="main-content" id="explain">
+                    <div class="top-bar-2">
+                        <div class="section-title">
+                            <h1>Code Explanation</h1><br />
+                            <p class="section-description">Get detailed explanations for any code snippet to enhance your understanding</p>
+                        </div>
+                    </div>
+                    
+                    <div class="code-input">
+                        <textarea id="explanation-input" placeholder="// Paste your code here..."></textarea>
+                        <div class="input-actions">
+                            <button id="explain-btn" class="primary-button">Explain Code</button>
+                            <div class="code-type">
+                                <select id="code-lang-select">
+                                    <option value="javascript">JavaScript</option>
+                                    <option value="typescript">TypeScript</option>
+                                    <option value="python">Python</option>
+                                    <option value="java">Java</option>
+                                    <option value="csharp">C#</option>
+                                    <option value="cpp">C++</option>
+                                    <option value="c">C</option>
+                                    <option value="go">Go</option>
+                                    <option value="swift">Swift</option>
+                                    <option value="kotlin">Kotlin</option>
+                                    <option value="ruby">Ruby</option>
+                                    <option value="php">PHP</option>
+                                    <option value="rust">Rust</option>
+                                    <option value="scala">Scala</option>
+                                    <option value="r">R</option>
+                                    <option value="dart">Dart</option>
+                                    <option value="sql">SQL</option>
+                                    <option value="html">HTML</option>
+                                    <option value="css">CSS</option>
+                                    <option value="xml">XML</option>
+                                    <option value="shell">Shell/Bash</option>
+                                    <option value="powershell">PowerShell</option>
+                                </select>
+                            </div>
+                            <button id="preview-code-btn" class="secondary-button" title="Preview HTML/CSS Code">
+                                <i class="fas fa-eye"></i> Preview Code
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Menambahkan kontainer respons AI khusus untuk Explain -->
+                    <div class="ai-response-container" id="explain-ai-response">
+                        <div class="response-header">
+                            <h3>AI Assistant Response</h3>
+                            <div class="response-actions">
+                                <button class="download-code-btn" data-section="explain"><i class="fas fa-download"></i> Download</button>
+                                <button><i class="fas fa-copy"></i> Copy</button>
+                                <button><i class="fas fa-redo"></i> Regenerate</button>
+                            </div>
+                        </div>
+                        <div class="response-content">
+                            <div class="welcome-message">
+                                <h2>Code Explanation Assistant 🔍</h2>
+                                <p>Paste your code in the text area above, and I'll provide a detailed explanation.</p>
+                                <p>I can explain syntax, logic flow, potential issues, and suggest improvements!</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Code Preview Modal -->
+                    <div id="code-preview-modal" class="modal">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h2>Code Preview</h2>
+                                <span class="close-preview-modal">&times;</span>
+                            </div>
+                            <div class="modal-body">
+                                <div id="preview-container">
+                                    <iframe id="preview-frame" sandbox="allow-same-origin allow-scripts"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Debug Section -->
+            <section id="debug">
+                <div class="main-content" id="debug">
+                    <div class="top-bar-2">
+                        <div class="section-title">
+                            <h1>Debug Your Code</h1><br/>
+                            <p class="section-description">Identify and fix issues in your code with our AI-powered debugging assistant</p>
+                        </div>
+                    </div>
+                    
+                    <div class="code-input">
+                        <textarea id="debug-input" placeholder="// Paste your code here..."></textarea>
+                        <textarea id="debug-issue" placeholder="Describe the issue you're experiencing..."></textarea>
+                        <div class="input-actions">
+                            <button id="debug-btn" class="primary-button">Debug Code</button>
+                            <div class="code-type">
+                                <select id="debug-lang-select">
+                                    <option value="javascript">JavaScript</option>
+                                    <option value="typescript">TypeScript</option>
+                                    <option value="python">Python</option>
+                                    <option value="java">Java</option>
+                                    <option value="csharp">C#</option>
+                                    <option value="cpp">C++</option>
+                                    <option value="c">C</option>
+                                    <option value="go">Go</option>
+                                    <option value="swift">Swift</option>
+                                    <option value="kotlin">Kotlin</option>
+                                    <option value="ruby">Ruby</option>
+                                    <option value="php">PHP</option>
+                                    <option value="rust">Rust</option>
+                                    <option value="scala">Scala</option>
+                                    <option value="r">R</option>
+                                    <option value="dart">Dart</option>
+                                    <option value="sql">SQL</option>
+                                    <option value="html">HTML</option>
+                                    <option value="css">CSS</option>
+                                    <option value="xml">XML</option>
+                                    <option value="shell">Shell/Bash</option>
+                                    <option value="powershell">PowerShell</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Menambahkan kontainer respons AI khusus untuk Debug -->
+                    <div class="ai-response-container" id="debug-ai-response">
+                        <div class="response-header">
+                            <h3>AI Assistant Response</h3>
+                            <div class="response-actions">
+                                <button class="download-code-btn" data-section="debug"><i class="fas fa-download"></i> Download</button>
+                                <button><i class="fas fa-copy"></i> Copy</button>
+                                <button><i class="fas fa-redo"></i> Regenerate</button>
+                            </div>
+                        </div>
+                        <div class="response-content">
+                            <div class="welcome-message">
+                                <h2>Debug Assistant 🐛</h2>
+                                <p>Paste your code and describe the issue you're experiencing. I'll help identify and fix the problems.</p>
+                                <p>I'll provide explanations for the bugs and suggest optimized solutions!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects">
+                <div class="main-content" id="projects">
+                    <div class="top-bar-2">
+                        <div class="section-title">
+                            <h1>Projects</h1>
+                            <p class="section-description">Manage your programming projects and track your progress</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Projects Content -->
+                    <div class="projects-grid page-1 active-page">
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Personal Portfolio</h3>
+                                <span class="project-status">In Progress</span>
+                            </div>
+                            <p class="project-description">Building a personal portfolio website with HTML, CSS and JavaScript</p>
+                            <div class="project-footer">
+                                <span class="project-date">Started: May 15, 2025</span>
+                                <button class="project-btn">Continue</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Weather App</h3>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                            <p class="project-description">A simple weather application using OpenWeather API</p>
+                            <div class="project-footer">
+                                <span class="project-date">Completed: Apr 20, 2025</span>
+                                <button class="project-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Task Manager</h3>
+                                <span class="project-status">Not Started</span>
+                            </div>
+                            <p class="project-description">A task management application with React and local storage</p>
+                            <div class="project-footer">
+                                <span class="project-date">Planned: June 10, 2025</span>
+                                <button class="project-btn">Start</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Blog Platform</h3>
+                                <span class="project-status">In Progress</span>
+                            </div>
+                            <p class="project-description">A full-stack blog platform with user authentication and markdown support</p>
+                            <div class="project-footer">
+                                <span class="project-date">Started: May 5, 2025</span>
+                                <button class="project-btn">Continue</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projects-grid page-2">
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>E-commerce Store</h3>
+                                <span class="project-status">Not Started</span>
+                            </div>
+                            <p class="project-description">An online store with product catalog, shopping cart, and payment processing</p>
+                            <div class="project-footer">
+                                <span class="project-date">Planned: July 1, 2025</span>
+                                <button class="project-btn">Start</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Recipe Finder</h3>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                            <p class="project-description">A recipe search application that lets users find recipes by ingredients</p>
+                            <div class="project-footer">
+                                <span class="project-date">Completed: Mar 12, 2025</span>
+                                <button class="project-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Fitness Tracker</h3>
+                                <span class="project-status">In Progress</span>
+                            </div>
+                            <p class="project-description">A fitness tracking app to log workouts and track progress over time</p>
+                            <div class="project-footer">
+                                <span class="project-date">Started: Apr 30, 2025</span>
+                                <button class="project-btn">Continue</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Movie Database</h3>
+                                <span class="project-status">Not Started</span>
+                            </div>
+                            <p class="project-description">A movie database app using a public API to display movie information</p>
+                            <div class="project-footer">
+                                <span class="project-date">Planned: June 15, 2025</span>
+                                <button class="project-btn">Start</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projects-grid page-3">
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Chat Application</h3>
+                                <span class="project-status">Not Started</span>
+                            </div>
+                            <p class="project-description">A real-time chat application using WebSockets and Node.js</p>
+                            <div class="project-footer">
+                                <span class="project-date">Planned: July 20, 2025</span>
+                                <button class="project-btn">Start</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Budget Tracker</h3>
+                                <span class="project-status">In Progress</span>
+                            </div>
+                            <p class="project-description">A budget tracking application to manage personal finances</p>
+                            <div class="project-footer">
+                                <span class="project-date">Started: May 25, 2025</span>
+                                <button class="project-btn">Continue</button>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3>Music Player</h3>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                            <p class="project-description">A custom music player with playlist management and audio visualization</p>
+                            <div class="project-footer">
+                                <span class="project-date">Completed: Feb 28, 2025</span>
+                                <button class="project-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="add-project-card">
+                            <i class="fas fa-plus-circle"></i>
+                            <p>Create New Project</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pagination">
+                        <button class="page-btn active" data-page="1">1</button>
+                        <button class="page-btn" data-page="2">2</button>
+                        <button class="page-btn" data-page="3">3</button>
+                    </div>
+
+                    <!-- Menambahkan kontainer respons AI khusus untuk Projects -->
+                    <div class="ai-response-container" id="projects-ai-response">
+                        <div class="response-header">
+                            <h3>AI Assistant Response</h3>
+                            <div class="response-actions">
+                                <button class="download-code-btn" data-section="projects"><i class="fas fa-download"></i> Download</button>
+                                <button><i class="fas fa-copy"></i> Copy</button>
+                                <button><i class="fas fa-redo"></i> Regenerate</button>
+                            </div>
+                        </div>
+                        <div class="response-content">
+                            <div class="welcome-message">
+                                <h2>Project Development Assistant 🚀</h2>
+                                <p>Select a project to continue working on, or let me help you start a new one.</p>
+                                <p>I can provide code snippets, architecture advice, and implementation guidance!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Section -->
+            <section id="progress">
+                <h2>Your Learning Progress</h2>
+                <div class="progress-overview">
+                    <div class="progress-card">
+                        <div class="progress-title">
+                            <h3>Overall Progress</h3>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 65%;">65%</div>
+                        </div>
+                        <p class="progress-detail">13/20 topics completed</p>
+                    </div>
+                </div>
+                <div class="skill-progress">
+                    <h3>Skills Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML & CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>React</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Node.js</span>
+                            <span>25%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="badges-section">
+                    <h3>Earned Badges</h3>
+                    <div class="badges-grid">
+                        <div class="badge">
+                            <i class="fas fa-award"></i>
+                            <span>HTML Master</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-code-branch"></i>
+                            <span>JavaScript Novice</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-bug"></i>
+                            <span>Bug Squasher</span>
+                        </div>
+                        <div class="badge locked">
+                            <i class="fas fa-lock"></i>
+                            <span>React Expert</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Section -->
+            <section id="pricing">
+                <h2>Choose Your Plan</h2>
+                <p class="section-description">Unlock the full potential of AI-powered learning with our premium plans</p>
+                
+                <div class="pricing-container">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Free</h3>
+                            <p class="price">$0<span>/month</span></p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Basic learning topics</li>
+                            <li><i class="fas fa-check"></i> Limited AI interactions</li>
+                            <li><i class="fas fa-check"></i> 5 coding challenges per month</li>
+                            <li><i class="fas fa-check"></i> Community support</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Advanced topics</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Project assistance</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Personalized learning path</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Certificate of completion</li>
+                        </ul>
+                        <button class="pricing-btn">Current Plan</button>
+                    </div>
+                    
+                    <div class="pricing-card popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Pro</h3>
+                            <p class="price">$19<span>/month</span></p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> All basic learning topics</li>
+                            <li><i class="fas fa-check"></i> Unlimited AI interactions</li>
+                            <li><i class="fas fa-check"></i> Unlimited coding challenges</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                            <li><i class="fas fa-check"></i> Advanced topics</li>
+                            <li><i class="fas fa-check"></i> Project assistance</li>
+                            <li><i class="fas fa-check"></i> Personalized learning path</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Certificate of completion</li>
+                        </ul>
+                        <button class="pricing-btn active">Upgrade Now</button>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <p class="price">$49<span>/month</span></p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> All Pro features</li>
+                            <li><i class="fas fa-check"></i> Unlimited AI interactions</li>
+                            <li><i class="fas fa-check"></i> Premium coding challenges</li>
+                            <li><i class="fas fa-check"></i> 24/7 priority support</li>
+                            <li><i class="fas fa-check"></i> Expert code reviews</li>
+                            <li><i class="fas fa-check"></i> Team collaboration</li>
+                            <li><i class="fas fa-check"></i> Advanced analytics</li>
+                            <li><i class="fas fa-check"></i> Certificate of completion</li>
+                        </ul>
+                        <button class="pricing-btn">Contact Sales</button>
+                    </div>
+                </div>
+                
+                <div class="testimonials">
+                    <h3>What Our Users Say</h3>
+                    <div class="testimonial-container">
+                        <div class="testimonial">
+                            <div class="testimonial-content">
+                                <p>"CodeMentor AI has transformed how I learn programming. The AI tutor feels like having a personal mentor available 24/7."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JD</div>
+                                <div class="author-info">
+                                    <h4>John Doe</h4>
+                                    <p>Web Developer</p>
+                                </div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial">
+                            <div class="testimonial-content">
+                                <p>"The personalized learning path and immediate feedback on my code has accelerated my progress. Best investment in my career!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JS</div>
+                                <div class="author-info">
+                                    <h4>Jane Smith</h4>
+                                    <p>Software Engineer</p>
+                                </div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-section">
+                    <h3>Frequently Asked Questions</h3>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>How does the AI tutoring work?</h4>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Our AI tutor uses advanced machine learning algorithms to understand your questions and provide personalized explanations, code examples, and guidance based on your specific needs and learning style.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Can I cancel my subscription anytime?</h4>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, you can cancel your subscription at any time. Your access will continue until the end of your billing period, and you won't be charged again.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Is there a refund policy?</h4>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We offer a 14-day money-back guarantee if you're not satisfied with our service. Contact our support team within 14 days of your purchase for a full refund.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Download Modal -->
+            <div id="download-modal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Download Code</h3>
+                        <span class="close-modal">&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div class="download-options">
+                            <div class="download-option">
+                                <h4>Download as Individual File</h4>
+                                <p>Export the code as a single file with appropriate extension</p>
+                                <div class="file-format-selector">
+                                    <select id="file-format">
+                                        <option value="js">JavaScript (.js)</option>
+                                        <option value="ts">TypeScript (.ts)</option>
+                                        <option value="py">Python (.py)</option>
+                                        <option value="java">Java (.java)</option>
+                                        <option value="cs">C# (.cs)</option>
+                                        <option value="cpp">C++ (.cpp)</option>
+                                        <option value="c">C (.c)</option>
+                                        <option value="go">Go (.go)</option>
+                                        <option value="swift">Swift (.swift)</option>
+                                        <option value="kt">Kotlin (.kt)</option>
+                                        <option value="rb">Ruby (.rb)</option>
+                                        <option value="php">PHP (.php)</option>
+                                        <option value="rs">Rust (.rs)</option>
+                                        <option value="scala">Scala (.scala)</option>
+                                        <option value="r">R (.r)</option>
+                                        <option value="dart">Dart (.dart)</option>
+                                        <option value="sql">SQL (.sql)</option>
+                                        <option value="html">HTML (.html)</option>
+                                        <option value="css">CSS (.css)</option>
+                                        <option value="xml">XML (.xml)</option>
+                                        <option value="sh">Shell/Bash (.sh)</option>
+                                        <option value="ps1">PowerShell (.ps1)</option>
+                                        <option value="txt">Text (.txt)</option>
+                                    </select>
+                                    <button id="download-file">Download File</button>
+                                </div>
+                            </div>
+                            
+                            <div class="download-option">
+                                <h4>Download as ZIP Archive</h4>
+                                <p>Export all detected code snippets as separate files in a ZIP archive</p>
+                                <button id="download-zip">Download ZIP</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="loading-overlay">
+        <div class="spinner"></div>
+        <p>AI is thinking...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
